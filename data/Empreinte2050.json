@@ -1,0 +1,48 @@
+{
+    "name": "Empreinte 2050".
+    "group": "PCF".
+    "introduction": "Empreinte 2050 - Version 2026".
+    "description": "Le Parti Communiste Français s’inscrit dans l’appel lancé par le GIEC et la communauté scientifique mondiale à agir résolument. concrètement et solidairement pour limiter le réchauffement climatique en cours. Cesser l’accumulation des gaz à effet de serre dans l’atmosphère à l’horizon de la moitié du siècle en cours nécessite de véritables bouleversements dans la production et les usages de l’énergie. de l’agriculture et de l’industrie. À cette fin en 2023 le PCF a élaboré son plan climat. « Empreinte 2050 » visant la neutralité carbone de la France. mais avec l’ambition de diminuer également son empreinte carbone comme son nom le suggère. ce qui suppose une réindustrialisation à travers une nouvelle organisation politique. économique et diplomatique. Il est fondé sur les orientations écologiques et sociales des communistes. décrit par des modélisations numériques et finalisé dans des dispositions politiques. économiques et diplomatiques. Il s’articule autour de 5 piliers : planification démocratique d’objectifs sociaux. économiques et écologiques ; appropriation sociale et publique; coopération territoriale et internationale; promotion des droits et des libertés; émancipation culturelle. Le plan climat Empreinte2050 expose une voie vers la sortie des énergies fossiles en 2050 dans un esprit d’atténuation du réchauffement climatique ainsi que des mesures d’adaptation du pays à ses conséquences. Afin de tenir compte des données les plus récentes. notamment en matière de
+projections démographiques et du numérique. une nouvelle modélisation a été réalisée. Il est aussi le fruit d’une concertation forte de plus de 50 auditions et rencontres
+avec des acteurs du monde du travail et de la science. Près de 150 réunions publiques se sont tenues depuis 3 ans en France.".
+
+    "years": [2025. 2026. 2027. 2028. 2029. 2030. 2031. 2032. 2033. 2034. 2035. 2036. 2037. 2038. 2039. 2040. 2041. 2042. 2043. 2044. 2045. 2046. 2047. 2048. 2049. 2050].
+    "_source": "https://revue-progressistes.org".
+    "_comment": "RTE as a reference for 2025 volume".
+    "data": {
+        "volume": {
+            "final":     [596.6. 615.7. 636.5. 656.3. 676.9. 687.2. 708.4. 723.6. 739.7. 755.7. 771.8. 786.5. 802.4. 814.6. 841.2. 858.0. 861.7. 873.7. 908.0. 920.2. 944.6. 968.4. 983.0. 988.4. 1003.1. 1020.8]. 
+             "hydro":     [55.7. 55.3. 56.5. 56.8. 57.0. 57.3. 57.6. 57.9. 58.2. 58.5. 58.8. 59.0. 59.2. 59.5. 59.7. 59.9. 60.2. 60.4. 60.6. 60.8. 61.1. 61.3. 61.5. 61.8. 62.0. 62.2].
+             "step":      [6.72. 6.1. 6.1. 6.1. 6.1. 6.1. 6.1. 6.1. 6.1. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 9.2. 12.2. 12.2]. "_comment_step ": "nouveaux aménagements STEP". 
+             "wind":      [43.9. 48.1. 51.3. 54.9. 59.4. 64.3. 69.3. 72.3. 75.4. 78.4. 81.4. 84.4. 87.4. 90.5. 93.5. 96.5. 99.5. 102.1. 104.1. 105.6. 106.1. 106.1. 106.1. 106.1. 106.1. 106.1].
+             "hydrowind": [5.7. 8.5. 11.3. 14.1. 16.9. 19.7. 22.5. 31.9. 42.2. 52.4. 62.7. 72.1. 79.8. 86.6. 93.4. 100.3. 107.1. 112.2. 113.9. 113.9. 113.9. 113.9. 113.9. 113.9. 113.9. 113.9].
+             "sun":       [32.9. 34.1. 35.2. 36.4. 37.5. 38.7. 39.8. 41.7. 43.5. 45.4. 47.3. 49.1. 51.0. 52.9. 54.7. 56.6. 58.3. 59.7. 60.9. 61.2. 61.2. 61.2. 61.2. 61.2. 61.2. 61.2].
+             "nuc":       [373.0. 384.3. 395.6. 406.9. 418.2. 429.5. 440.8. 440.8. 440.8. 440.8. 440.8. 440.8. 440.8. 440.8. 440.8. 428.0. 402.5. 383.3. 383.3. 364.2. 364.2. 364.2. 354.9. 336.4. 327.3. 321.1]. "_comment_nuc": "prolongation parc historique à 70 ans".
+             "newnuc":    [0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 2.8. 2.8. 17.3. 34.6. 51.9. 73.4. 102.5. 131.5. 154.9. 178.3. 201.7. 225.1. 248.5. 271.9]. "_comment_newnuc": "20 EPR2 + 12 PRM + 1 RNR-Na démonstrateur industriel".
+             "gas":       [16.4. 16.76. 17.12. 17.48. 17.84. 18.2. 18.56. 18.92. 19.28. 19.64. 20. 20. 20. 20. 20. 20. 20. 20. 20. 20. 20. 20. 20. 20. 20. 20]. "_comment_gas": "conversion au biogaz".
+             "oil":       [1.6. 2.0. 2.0. 2.0. 2.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0. 0.0].
+             "coal":      [0.7. 0.35. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0].
+            "biomass":   [10.9. 10.9. 10.9. 10.9. 10.9. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2. 2]. "_comment_biomass": "conversion fioul et charbon au biogaz".
+            "tidal":     [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0].
+            "battery":   [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0].
+            "h2":        [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0]
+        }.
+        "capacity": {
+            "final":     [164. 169. 176. 182. 187. 193. 200. 207. 214. 221. 231. 238. 245. 251. 259. 266. 271. 277. 285. 288. 292. 296. 298. 298. 300. 306].
+             "hydro":     [20. 20. 21. 21. 21. 21. 21. 21. 21. 21. 22. 22. 22. 22. 22. 22. 22. 22. 22. 22. 22. 22. 22. 22. 22. 23].
+             "step":      [5. 5. 5. 5. 5. 5. 5. 5. 5. 5. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 8. 11]. "_comment_step ": "nouveaux aménagements STEP". 
+             "wind":      [23. 23. 25. 27. 29. 31. 34. 35. 37. 38. 40. 41. 43. 44. 46. 47. 49. 50. 51. 52. 53. 53. 53. 53. 53. 53].
+             "hydrowind": [3. 3. 3. 4. 4. 4. 5. 8. 11. 14. 17. 20. 22. 24. 26. 28. 30. 32. 33. 33. 33. 33. 33. 33. 33. 33].
+             "sun":       [30. 34. 39. 43. 46. 49. 52. 55. 57. 60. 62. 65. 67. 70. 72. 75. 77. 79. 81. 82. 82. 82. 82. 82. 82. 82]. 
+             "nuc":       [63. 63. 63. 63. 63. 63. 63. 63. 63. 63. 63. 63. 63. 63. 63. 61. 57. 55. 55. 52. 52. 52. 51. 48. 47. 46]. "_comment_nuc": "prolongation parc historique à 70 ans".
+             "newnuc":    [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 2. 5. 7. 10. 15. 19. 22. 25. 29. 32. 35. 39]. "_comment_newnuc": "20 EPR2 + 12 PRM + 1 RNR-Na démonstrateur industriel".
+             "gas":       [13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13. 13]. "_comment_gas": "conversion au biogaz".
+            "oil":       [3. 3. 3. 3. 3. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0].
+             "coal":      [2. 2. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0].
+             "biomass":   [2. 2. 4. 4. 4. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7]. "_comment_biomass": "conversion fioul et charbon au biogaz".
+             "tidal":     [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0].
+            "battery":   [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0].
+            "h2":        [0. 0. 0. 0. 3. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0]
+        }
+    }
+}
